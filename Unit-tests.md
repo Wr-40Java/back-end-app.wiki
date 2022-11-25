@@ -5,7 +5,7 @@ The following libraries should be used for Unit testing:
  - Spring REST - [Spring MockMVC](https://spring.io/guides/gs/testing-web/) 
  - Assertion - [AssertJ](https://assertj.github.io/doc/)
 
-### 2. Test File Names
+### 2. Test file names
 Testing file should be named as code file with suffix Test:
 <em>UserService.java -> UserService<strong>Test</strong>.java </em>
 
@@ -13,7 +13,7 @@ Testing file should be named as code file with suffix Test:
   Method names must match the template:
   <strong>Should_ExpectedBehavior_When_StateUnderTest</strong>
 
-### 4. Best Practices for test case writing
+### 4. Best practices for test case writing
 - Test case should be readable
 - Method should have comment separators: **// Given/When/Then**
 - The name of the method should be matching the template (_**see point 3.**_)
