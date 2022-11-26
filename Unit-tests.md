@@ -47,7 +47,6 @@ Testing file should be named as code file with suffix Test:
 Unit testing:
 - https://reflectoring.io/unit-testing-spring-boot/
 - https://thepracticaldeveloper.com/write-bdd-unit-tests-with-bddmockito-and-assertj/
-- https://reflectoring.io/unit-testing-spring-boot/
 - https://www.vogella.com/tutorials/JUnit/article.html
 - https://www.baeldung.com/tag/assertj
 
