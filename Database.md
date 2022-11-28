@@ -3,6 +3,10 @@ In this project we are going to use latest version of **PostgreSQL** which is fu
 
 More details about chosen database can be found here: [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
+# Database ERD Scheme
+![dbscheme](https://user-images.githubusercontent.com/46621470/204400193-ffa1f979-8462-48c2-b9f4-e640f2d149ff.png)
+
+
 # Tables General Description
 ### Entities tables
  - **user_table** - system users
