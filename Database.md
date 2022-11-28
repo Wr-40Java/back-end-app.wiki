@@ -1,6 +1,8 @@
 # Used Database
 In this project we are going to use latest version of **PostgreSQL** which is fully object-relational database system
 
+More details about chosen database can be found here: [PostgreSQL Documentation](https://www.postgresql.org/docs/)
+
 # Tables General Description
 ### Entities tables
  - **user_table** - system users
