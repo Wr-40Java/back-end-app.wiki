@@ -1,4 +1,5 @@
-1. To keep data consistent we use **Liquibase** for migrations versioning. [PostgreSQL documentation] (https://docs.liquibase.com/home.html)
+### 1. To keep data consistent 
+   We use **Liquibase** for migrations versioning. [PostgreSQL documentation] (https://docs.liquibase.com/home.html)
 The main difference decided was that unlike Flyway it is rather high-level solution so possible migration to Oracle/MySQL would be much easie in the future
 
 ### 2. Database scheme (ERD)
