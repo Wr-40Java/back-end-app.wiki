@@ -25,3 +25,12 @@ Make sure that instead of naming a primary key representing an identity number a
 ### 7. Foreign keys naming.
 
 Similar to primary keys, you can add prefix or suffix to a foreign key name, like _FK_Room_No_.
+
+### Usefull links :
+
+https://www.oracle.com/technetwork/java/codeconventions-150003.pdf
+
+[https://](https://www.drupal.org/docs/develop/coding-standards/list-of-sql-reserved-words)[www.drupal.org/docs/develop/coding-standards/list-of-sql-reserved-words](https://www.drupal.org/docs/develop/coding-standards/list-of-sql-reserved-words)
+
+https://www.geeksforgeeks.org/database-table-and-column-naming-conventions/
+
