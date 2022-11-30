@@ -20,7 +20,7 @@ More details about chosen database can be found here: [PostgreSQL Documentation]
  - **insurance_company** - insurance company providing insurance for car
  - **car_company** - table joining many to many relation between car and insurance company
 
-# Local Database installation with pgAdmin4
+# 4. Local Database installation with pgAdmin4
  **1. Create local database softserve_car_api**
 
 ![database1](https://user-images.githubusercontent.com/46621470/204337355-b02c0322-2232-4df1-b566-250fa7b377ad.PNG)
