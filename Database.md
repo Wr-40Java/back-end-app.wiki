@@ -1,13 +1,13 @@
-# Used Database
+# 1. Used Database
 In this project we are going to use latest version of **PostgreSQL** which is fully object-relational database system
 
 More details about chosen database can be found here: [PostgreSQL Documentation](https://www.postgresql.org/docs/)
 
-# Database ERD Scheme
+# 2. Database ERD Scheme
 ![dbscheme](https://user-images.githubusercontent.com/46621470/204400193-ffa1f979-8462-48c2-b9f4-e640f2d149ff.png)
 
 
-# Tables General Description
+# 3. Tables General Description
 ### Entities tables
  - **user_table** - system users
  - **car** - users cars
